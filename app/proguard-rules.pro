@@ -1,1 +1,1 @@
-# Add project specific ProGuard rules here.
+# Offline ProGuard rules

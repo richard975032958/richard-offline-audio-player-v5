@@ -4,15 +4,15 @@ plugins {
 }
 
 android {
-    namespace = "com.example.audioplayer"
+    namespace = "com.richard.audioplayer"
     compileSdk = 34
 
     defaultConfig {
         applicationId = "com.example.audioplayer"
         minSdk = 24
         targetSdk = 34
-        versionCode = 1
-        versionName = "1.0.0"
+        versionCode = 2
+        versionName = "2.0.0-offline"
     }
 
     buildTypes {
@@ -48,6 +48,7 @@ dependencies {
     implementation("androidx.compose.ui:ui")
     implementation("androidx.compose.material3:material3")
     implementation("androidx.compose.material:material-icons-extended")
+    implementation("androidx.documentfile:documentfile:1.0.1")
 
     val media3Version = "1.3.1"
     implementation("androidx.media3:media3-exoplayer:$media3Version")
